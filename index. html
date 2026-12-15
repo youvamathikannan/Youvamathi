@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #263247;
+}
+header {
+  background: #172b4d;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+header h1 { font-size: 36px; }
+header p { color: #d5dfef; }
+nav {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+nav a {
+  margin: 10px;
+  color: #172b4d;
+  text-decoration: none;
+  font-weight: bold;
+}
+section {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+}
+h2 { color: #2455a4; }
+footer {
+  text-align: center;
+  background: #172b4d;
+  color: white;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Your Name</h1>
+<p>B.Sc. Mathematics | Aspiring Professional</p>
+<p>Welcome to My Portfolio</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Internship</a>
+<a href="#publications">Publications</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a B.Sc. Mathematics student with an interest in
+problem-solving, analytical thinking and learning new skills.
+I am eager to explore career opportunities and develop
+my professional knowledge.</p>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<p><b>B.Sc. Mathematics</b></p>
+<p>Your College Name</p>
+<p>Your Academic Year</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul>
+<li>Mathematical Problem Solving</li>
+<li>Analytical Thinking</li>
+<li>Communication Skills</li>
+<li>MS Office</li>
+<li>Teamwork</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p><b>Magnetic Chaos Pendulum</b></p>
+<p>A mathematical working model demonstrating
+chaotic motion and the influence of magnetic fields.</p>
+</section>
+
+<section id="experience">
+<h2>Internship</h2>
+<p>Add your internship details here.</p>
+</section>
+
+<section id="publications">
+<h2>Publications</h2>
+<p>Add your published research paper details here.</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: yourmail@gmail.com</p>
+<p>GitHub: Your GitHub Profile Link</p>
+<p>LinkedIn: Your LinkedIn Profile Link</p>
+</section>
+
+<footer>
+<p>© 2026 Your Name | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
